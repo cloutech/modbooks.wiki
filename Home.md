@@ -11,7 +11,7 @@ current version: 1.0.1 compatible and tested with Vintagestory 1.14.2
 
 
 ***
-
+Infos on the **VTML parser**, see: [VintageStory Wiki - VTML](https://wiki.vintagestory.at/index.php?title=VTML)
 
 ## **modbooks** 
 features books in various colors to be crafted in order to give players the ability to share information. In order to do so players need to craft paper, ink, quill, inkwell and pencils thus learning about how humankind discovered and made iron based ink and pencils. 
