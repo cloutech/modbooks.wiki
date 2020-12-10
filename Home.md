@@ -3,5 +3,6 @@
 a Mod for Vintagestory.at
 current version: 1.0.0 compatible and tested with Vintagestory 1.14.0
 
-modbooks features books in various colors to be crafted in order to give players the ability to share information. In order to do so players need to craft paper, ink, quill, inkwell and pencils thus learning about how humankind discovered and made iron based ink and pencils. 
+**modbooks **features books in various colors to be crafted in order to give players the ability to share information. In order to do so players need to craft paper, ink, quill, inkwell and pencils thus learning about how humankind discovered and made iron based ink and pencils. 
 After crafting all the parts for the book and mixing up various chemicals in barrels players can start to share books and papers with information they wrote.
+
