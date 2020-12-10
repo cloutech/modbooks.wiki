@@ -3,6 +3,16 @@
 a Mod for Vintagestory.at
 current version: 1.0.0 compatible and tested with Vintagestory 1.14.0
 
-**modbooks **features books in various colors to be crafted in order to give players the ability to share information. In order to do so players need to craft paper, ink, quill, inkwell and pencils thus learning about how humankind discovered and made iron based ink and pencils. 
+**modbooks** features books in various colors to be crafted in order to give players the ability to share information. In order to do so players need to craft paper, ink, quill, inkwell and pencils thus learning about how humankind discovered and made iron based ink and pencils. 
 After crafting all the parts for the book and mixing up various chemicals in barrels players can start to share books and papers with information they wrote.
 
+There is an extensive help entry within the game to help players find their way! :)
+
+**The text editor, book, and help entry:**
+![](https://raw.githubusercontent.com/cloutech/modbooks/main/pic/editor.png)
+
+**Books and paper:**
+![](https://raw.githubusercontent.com/cloutech/modbooks/main/pic/books.png)
+
+**Making ink: from water to acid to ink!**
+![](https://raw.githubusercontent.com/cloutech/modbooks/main/pic/chemink.png)
