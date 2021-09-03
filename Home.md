@@ -7,7 +7,7 @@ current version: 1.0.1 compatible and tested with Vintagestory 1.14.2
 ***
 
 
-**Latest verstion, Download:** - [ModBooksV101 - Version 1.0.1](https://github.com/cloutech/modbooks/blob/main/Releases/ModBooksV12.7z)
+**Latest verstion, Download:** - [ModBooksV101 - Version 1.2.0](https://github.com/cloutech/modbooks/blob/main/Releases/ModBooksV12.7z)
 
 
 ***
