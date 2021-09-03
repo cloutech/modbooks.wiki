@@ -9,7 +9,7 @@ current version: 1.0.1 compatible and tested with Vintagestory 1.14.2
 
 **Latest verstion, Download:** 
 
-[ModBooksV120 - Version 1.2.0 // .7z ](https://github.com/cloutech/modbooks/raw/e9b4ab960f66f1a155cda7a95a5e4b17ba2dc8be/Releases/ModBooksV120.7z)
+[ModBooksV120 - Version 1.2.0 // .7z ](https://github.com/cloutech/modbooks/raw/main/Releases/ModBooksV120.7z)
 
 [ModBooksV120 - Version 1.2.0 // .zip ](https://github.com/cloutech/modbooks/raw/main/Releases/ModBooksV120.zip)
 
