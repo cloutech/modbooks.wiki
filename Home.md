@@ -1,7 +1,7 @@
 # **modbooks**
 
 a Mod for Vintagestory.at
-current version: 1.0.1 compatible and tested with Vintagestory 1.14.2
+current version: 1.2.0 compatible and tested with Vintagestory 1.15.5
 
 
 ***
