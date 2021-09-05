@@ -1,17 +1,17 @@
 # **modbooks**
 
 a Mod for Vintagestory.at
-current version: 1.2.5 compatible and tested with Vintagestory 1.15.5
+current version: 1.2.6 compatible and tested with Vintagestory 1.15.5
 
 
 ***
 
 
 **Latest verstion, Download:** 
+[ModBooksV120 - Version 1.2.6 // .zip ](https://github.com/cloutech/modbooks/raw/main/Releases/ModBooksV126.zip)
 
+old:
 [ModBooksV120 - Version 1.2.5 // .zip ](https://github.com/cloutech/modbooks/raw/main/Releases/ModBooksV125.zip)
-
-older:
 [ModBooksV120 - Version 1.2.0 // .zip ](https://github.com/cloutech/modbooks/raw/main/Releases/ModBooksV120.zip)
 
 ***
